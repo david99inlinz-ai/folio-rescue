@@ -1,0 +1,16 @@
+diff --git a/src/pdf/src/editor.js b/src/pdf/src/editor.js
+--- a/src/pdf/src/editor.js
++++ b/src/pdf/src/editor.js
+@@ -1,4 +1,4 @@
+-import * as pdfjs from 'pdfjs-dist';
++import * as pdfjs from 'pdfjs-dist/legacy/build/pdf.mjs';
+ import workerUrl from 'virtual:pdf-worker-url';
+ import { PDFDocument, PDFName, PDFString } from 'pdf-lib';
+ import { loadPdfDocument, savePdf } from './core/version.js';
+diff --git a/src/pdf/src/pdf-worker.js b/src/pdf/src/pdf-worker.js
+--- a/src/pdf/src/pdf-worker.js
++++ b/src/pdf/src/pdf-worker.js
+@@ -1,2 +1,2 @@
+-import { WorkerMessageHandler } from 'pdfjs-dist/build/pdf.worker.mjs';
++import { WorkerMessageHandler } from 'pdfjs-dist/legacy/build/pdf.worker.mjs';
+ import { outlinePort } from './core/outline-transport.js';

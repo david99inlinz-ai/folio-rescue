@@ -1,0 +1,23 @@
+Folio Rescue
+Copyright (c) 2026 Folio Rescue contributors
+SPDX-License-Identifier: AGPL-3.0-only
+
+The command-line implementation and test harness are independent work.
+The companion patch changes two module imports in Puter PDF Editor.
+Modification date 2026-12-31. Source files and licensing are listed below.
+
+Puter PDF Editor, Puter Technologies Inc. and contributors
+https://github.com/HeyPuter/everything/tree/29453aee8ca22aa6128d7eb7a5e91353de000631/src/pdf
+src/pdf/src/editor.js and src/pdf/src/pdf-worker.js
+The PDF module supplies its own GNU Affero General Public License v3.
+The original issue and any later discussion belong to their authors.
+https://github.com/HeyPuter/everything/issues/299
+
+The comparison reads separately obtained PDF.js distribution files.
+PDF.js is a Mozilla and community project under the Apache License 2.0.
+The legacy method in these files is provided by core-js under the MIT license.
+https://github.com/mozilla/pdf.js
+https://github.com/zloirock/core-js
+
+No PDF.js binaries, third-party distribution bundles, user documents or
+accounts are included. Refer to each installed package for its notices.
